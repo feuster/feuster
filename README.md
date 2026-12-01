@@ -13,7 +13,6 @@ Here is a list of the more relevant ones.
 [![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?logo=markdown&logoColor=white)](https://www.markdownguide.org/)
 
 ## Tools
-[![Static Badge](https://img.shields.io/badge/Ranorex%20Studio-%23e10714?logo=.NET)](https://www.ranorex.com/)
 [![Static Badge](https://img.shields.io/badge/Visual%20Studio-%235C2D91?style=flat&logo=Visual%20Studio&logoColor=FFFFFF)](https://visualstudio.microsoft.com)
 [![Static Badge](https://img.shields.io/badge/Visual%20Studio%20Code-%23007ACC?style=flat&logo=Visual%20Studio%20Code)](https://code.visualstudio.com/)
 [![Static Badge](https://img.shields.io/badge/Lazarus%20IDE-000000?style=flat&logo=lazarus)](https://www.lazarus-ide.org/)
@@ -31,6 +30,10 @@ Here is a list of the more relevant ones.
 [![Static Badge](https://img.shields.io/badge/Bambu%20Studio-%2300AE42?style=flat&logo=BambuLab&logoColor=%23FFFFFF)](https://bambulab.com/en/download/studio)
 [![Static Badge](https://img.shields.io/badge/draw%2Eio-%23F08705?style=flat&logo=diagramsdotnet&logoColor=%23FFFFFF)](https://draw.io)
 
+## Automation
+[![Static Badge](https://img.shields.io/badge/Ranorex%20Studio-%23e10714?logo=.NET)](https://www.ranorex.com/)
+[![Static Badge](https://img.shields.io/badge/Playwright-%2345ba4b?logo=htmx)](https://playwright.dev/)
+
 ## AI
 [![Claude Desktop](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)](https://claude.ai)
 [![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000?logo=githubcopilot&logoColor=fff)](https://copilot.com/)
@@ -43,6 +46,7 @@ Here is a list of the more relevant ones.
 [![Static Badge](https://img.shields.io/badge/FileZilla-%23BF0000?logo=filezilla)](https://filezilla-project.org/)
 [![Static Badge](https://img.shields.io/badge/NSIS-%2301B0F0?logo=nsis&logoColor=%23FFFFFF)](https://nsis.sourceforge.io/Main_Page)
 [![Static Badge](https://img.shields.io/badge/Wikipedia-%23000000?logo=wikipedia)](https://en.wikipedia.org/wiki/Main_Page)
+[![Static Badge](https://img.shields.io/badge/VLC-%23ffffff?logo=vlcmediaplayer)](https://www.videolan.org/)
 
 ## Tryouts (tried, but not really working with)
 [![Static Badge](https://img.shields.io/badge/ACCELQ-%23000000?logo=html5&logoColor=%23E34F26)](https://www.accelq.com)
